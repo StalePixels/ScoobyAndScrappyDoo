@@ -1,0 +1,8 @@
+view.c
+tiles.c
+text.c
+things.c
+scenes.c
+blit.asm
+../../lib/gitinit2gameshit/src/copper/sp_copper_load.c
+../../lib/gitinit2gameshit/src/copper/sp_copper_mode.c
