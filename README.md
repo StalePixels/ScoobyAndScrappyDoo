@@ -6,6 +6,16 @@ Scooby & Scrappy Doo, by PAL Developments for Hi-Tec Software, a game of 1991 fo
 
 Scooby and Shaggy ran from a ghost. You are Scrappy. Go right through the castle, the wood, the halls and the dungeon, and find them. Fists help.
 
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Scooby & Scrappy Doo Enhancer](https://spun.nextbestnetwork.com/catalogue/q892j7). On a Next with SPUN:
+
+```
+.spun get q892j7
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/q892j7/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/scooby_and_scrappy_doo](https://www.stalepixels.com/dev/spooge/scooby_and_scrappy_doo/).
+
 ## What you need
 
 - A ZX Spectrum Next, with 1 MB or 2 MB.
